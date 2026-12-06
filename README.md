@@ -8,19 +8,19 @@ Gosto muito de Cibersegurança, e espero um dia ser um ótimo profissional da à
 -----------------------
 
 ### Minhas tecnologias em andamento.
-[Python](<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />)
+[Python]<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />
 
-[HTML](<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width="100px" />)
+[HTML]<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" width="100px" />
 
-[CSS](<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" width="100px" />)
+[CSS]<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" width="100px" />
 
-[JAVASCRIPT](<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="100px" />)
+[JAVASCRIPT]<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="100px" />
 
-[KALI](<i class="devicon-kalilinux-original"></i>)
+[KALI]<i class="devicon-kalilinux-original"></i>
 
-[REACT](<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="100px" />)
+[REACT]<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="100px" />
 
-[FIREBIRD](<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebird/firebird-original.svg" width="100px"/>)
+[FIREBIRD]<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebird/firebird-original.svg" width="100px"/>
 
 <!--
 **nscjr/nscjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
