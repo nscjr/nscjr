@@ -2,7 +2,7 @@
 
 🤖 Olá! Me chamo Neilton Jr.<br>
 
-🧑‍💻 Sou formado em Analise e Desenvolimento de Sistemas, e já fiz alguns cursos na DIO.
+🧑‍💻 Sou formado em Analise e Desenvolimento de Sistemas, e já fiz alguns cursos na DIO.<br>
 Gosto muito de Cibersegurança, e espero um dia ser um ótimo profissional da àrea.<br>
 
 💼 [Acesse o meu Linkedin](https://www.linkedin.com/in/neiltonjunior/)
@@ -29,8 +29,8 @@ Gosto muito de Cibersegurança, e espero um dia ser um ótimo profissional da à
 |Formação Cybersecurity Specialist | [Certificado](https://hermes.dio.me/certificates/E6NYYHUZ.pdf) |
 
 
-
-(![Nscjr's GitHub stats](https://github-readme-stats.vercel.app/api?username=nscjr&show_icons=true&theme=radical))
+------------------------------------------------
+![Nscjr's GitHub stats](https://github-readme-stats.vercel.app/api?username=nscjr&show_icons=true&theme=radical)
 <!--
 **nscjr/nscjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
